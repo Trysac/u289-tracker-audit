@@ -30,7 +30,7 @@ No other timeline or effort values are recorded in the source.
 
 ## Demo
 
-Terminal: `npx tracker-audit page.html --page-url https://example.com/` prints one line per finding and returns 1 when an ungated tracker exists.
+Terminal: `node dist/bin.js page.html --page-url https://example.com/` prints one line per finding and returns 1 when an ungated tracker exists.
 
 ## Factory run u289 (measured from API usage)
 

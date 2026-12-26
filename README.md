@@ -37,9 +37,11 @@ A consent-gated snippet (`type="text/plain"`) is still reported, with `gated: tr
 
 ### Command line
 
+From a clone built with `npm ci && npm run build`:
+
 ```sh
-npx tracker-audit page.html --page-url https://example.com/
-npx tracker-audit page.html --page-url https://example.com/ --format json
+node dist/bin.js page.html --page-url https://example.com/
+node dist/bin.js page.html --page-url https://example.com/ --format json
 ```
 
 | Exit code | Meaning |
