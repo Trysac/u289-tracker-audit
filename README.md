@@ -19,7 +19,7 @@ cd ../your-project && npm install ../u289-tracker-audit
 
 Imports keep the package name: `import { ... } from "@trysac/tracker-audit"`.
 
-Requires Node.js 20 or newer. The package is ES modules with TypeScript declarations and has no runtime dependencies.
+Requires Node.js 22 or newer. The package is ES modules with TypeScript declarations and has no runtime dependencies.
 
 ## Usage
 
